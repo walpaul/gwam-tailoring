@@ -475,7 +475,14 @@
     "Yes. Bulk and wholesale orders are welcome. Send us the items and quantities on WhatsApp.": "Ndiyo. Oda za jumla zinakaribishwa. Tutumie bidhaa na idadi kwenye WhatsApp.",
     "Do you deliver outside Dar es Salaam?": "Mnasafirisha nje ya Dar es Salaam?",
     "We deliver within Dar es Salaam. For customers elsewhere in Tanzania or East Africa, we deliver your order to your transport agent in Dar es Salaam.": "Tunasafirisha ndani ya Dar es Salaam. Kwa wateja wa mikoani au Afrika Mashariki, tunapeleka oda yako kwa wakala wako wa usafirishaji hapa Dar es Salaam.",
-    "M-Pesa, Mixx by Yas, Airtel Money, bank transfer, or bank card on our POS machine at the shop.": "M-Pesa, Mixx by Yas, Airtel Money, uhamisho wa benki, au kadi ya benki kwenye mashine yetu ya POS dukani."
+    "M-Pesa, Mixx by Yas, Airtel Money, bank transfer, or bank card on our POS machine at the shop.": "M-Pesa, Mixx by Yas, Airtel Money, uhamisho wa benki, au kadi ya benki kwenye mashine yetu ya POS dukani.",
+    "Sewing thread cones in white, black and other colours": "Koni za nyuzi za kushonea: nyeupe, nyeusi na rangi nyingine",
+    "Flying Tiger machine needles (HA&times;1 / 15&times;1)": "Sindano za cherehani za Flying Tiger (HA&times;1 / 15&times;1)",
+    "Balance brand hand needles": "Sindano za mkono za chapa ya Balance",
+    "White thread cones": "Koni za nyuzi nyeupe",
+    "Black thread cone": "Koni ya nyuzi nyeusi",
+    "Flying Tiger machine needles": "Sindano za cherehani za Flying Tiger",
+    "Balance hand needles": "Sindano za mkono za Balance"
   },
   "attr": {
     "GWAM | Sewing Supplies, Farm Services, Surveying and Machinery Rentals": "GWAM | Vifaa vya Ushonaji, Huduma za Kilimo, Upimaji Ardhi na Ukodishaji wa Mitambo",
@@ -613,7 +620,11 @@
     "Hello GWAM Tailoring, I'd like a price for zippers and zipper sliders.": "Habari GWAM Tailoring, naomba bei ya zipu na vichwa vya zipu.",
     "Hello GWAM Tailoring, I'd like a price for buttons.": "Habari GWAM Tailoring, naomba bei ya vifungo.",
     "Sewing machines and tailoring accessories in Dar es Salaam: new machines with a 6-month warranty, lace, rhinestone appliqués, buttons, zippers, shoulder pads, threads and spare parts. Wholesale welcome.": "Cherehani na vifaa vya ushonaji Dar es Salaam: cherehani mpya zenye dhamana ya miezi 6, lesi, mapambo ya vito, vifungo, zipu, pedi za mabega, nyuzi na vipuri. Jumla inakaribishwa.",
-    "GWAM Tailoring home": "Mwanzo wa GWAM Tailoring"
+    "GWAM Tailoring home": "Mwanzo wa GWAM Tailoring",
+    "Two white sewing thread cones": "Koni mbili za nyuzi nyeupe za kushonea",
+    "Black sewing thread cone": "Koni ya nyuzi nyeusi ya kushonea",
+    "Flying Tiger machine needles HAx1 15x1 size 90/14, box and pack": "Sindano za cherehani za Flying Tiger HAx1 15x1 saizi 90/14, boksi na pakiti",
+    "Balance brand steel hand needles No. 5/0": "Sindano za mkono za chuma za chapa ya Balance Na. 5/0"
   },
   "raw": [
     [
