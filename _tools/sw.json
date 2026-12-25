@@ -538,7 +538,19 @@
     "Feed dogs, needle clamps, bobbin winders and motor belts": "Meno ya feed, vibano vya sindano, vizungushio vya bobini na mikanda ya mota",
     "Screwdrivers and sharpening belts": "Bisibisi na mikanda ya kunoa",
     "Two Birds tailoring tape measures": "Tepu za kupimia za ushonaji za Two Birds",
-    "Hot glue guns": "Bunduki za gundi moto"
+    "Hot glue guns": "Bunduki za gundi moto",
+    "Lining fabrics: TC, poplin &amp; taffeta": "Vitambaa vya ndani: TC, poplin na tafeta",
+    "Lining fabrics": "Vitambaa vya ndani",
+    "Lining and interlining fabrics for the inside of suits, jackets, dresses, shirts and uniforms, in many colours.": "Vitambaa vya ndani (lining na interlining) kwa suti, jaketi, magauni, mashati na sare, kwa rangi nyingi.",
+    "TC": "TC",
+    "Poplin": "Poplin",
+    ": smooth, light plain-weave fabric for shirts, dresses, linings and school uniforms": ": kitambaa laini na chepesi kwa mashati, magauni, lining na sare za shule",
+    "Taffeta": "Tafeta",
+    ": smooth, slightly shiny lining for suits, jackets, dresses and gowns": ": lining laini inayong'aa kidogo kwa suti, jaketi, magauni na gauni za sherehe",
+    "Many colours": "Rangi nyingi",
+    "TC and poplin in many colours": "TC na poplin za rangi nyingi",
+    "Taffeta lining": "Lining ya tafeta",
+    "(polyester-cotton): strong and easy to wash, for pocketing, linings, shirts and uniforms": "(polyester na pamba): imara na rahisi kufua, kwa mifuko ya ndani, lining, mashati na sare"
   },
   "attr": {
     "GWAM | Sewing Supplies, Farm Services, Surveying and Machinery Rentals": "GWAM | Vifaa vya Ushonaji, Huduma za Kilimo, Upimaji Ardhi na Ukodishaji wa Mitambo",
@@ -725,7 +737,11 @@
     "Sewing machine part: Sharpening belts for cutting machines": "Kipuri cha cherehani: Mikanda ya kunoa kwa mashine za kukata",
     "Blue 60 W hot glue gun": "Bunduki ya bluu ya gundi moto ya 60 W",
     "Two Birds tailoring tape measures in their box, in several colours": "Tepu za kupimia za ushonaji za Two Birds kwenye boksi, rangi kadhaa",
-    "Tailoring awls and tweezers": "Vitobolea na koleo ndogo za ushonaji"
+    "Tailoring awls and tweezers": "Vitobolea na koleo ndogo za ushonaji",
+    "Hello GWAM Tailoring, I'd like a price for TC, poplin or taffeta fabric.": "Habari GWAM Tailoring, naomba bei ya kitambaa cha TC, poplin au tafeta.",
+    "Folded TC and poplin fabrics in white, blue, green, lilac, pink and purple": "Vitambaa vya TC na poplin vilivyokunjwa: nyeupe, bluu, kijani, zambarau hafifu, waridi na zambarau",
+    "Blue taffeta lining fabric with a pinked edge": "Kitambaa cha bluu cha lining ya tafeta chenye ukingo wa meno",
+    "Sewing machines and tailoring accessories in Dar es Salaam: new machines with a 6-month warranty, lace, rhinestone appliqués, buttons, zippers, lining fabrics, threads and spare parts. Wholesale welcome.": "Cherehani na vifaa vya ushonaji Dar es Salaam: cherehani mpya zenye dhamana ya miezi 6, lesi, mapambo ya vito, vifungo, zipu, vitambaa vya ndani, nyuzi na vipuri. Jumla inakaribishwa."
   },
   "raw": [
     [
