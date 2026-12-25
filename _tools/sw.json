@@ -630,7 +630,10 @@
     "Replacement abrasive belts for the knife sharpener on straight-knife cloth cutting machines.": "Mikanda ya kubadilisha ya kunolea kisu cha mashine za kukata vitambaa.",
     "Trim the fabric edge before the overlock sews it. Replace when the edge looks rough or the fabric is chewed. Tell us the knife model, for example KR23 or KR35.": "Hukata ukingo wa kitambaa kabla overlock haijashona. Badilisha ukingo ukionekana mbaya au kitambaa kikitafunwa. Tuambie aina ya kisu, kwa mfano KR23 au KR35.",
     "What each item is for": "Kila bidhaa ni ya nini",
-    "Yes. Send us the brand and model of your machine, a clear photo of the old part and how many you need, and we will confirm the right part before you pay.": "Ndiyo. Tutumie chapa na aina ya cherehani yako, picha safi ya kipuri cha zamani na idadi unayohitaji, nasi tutathibitisha kipuri sahihi kabla hujalipa."
+    "Yes. Send us the brand and model of your machine, a clear photo of the old part and how many you need, and we will confirm the right part before you pay.": "Ndiyo. Tutumie chapa na aina ya cherehani yako, picha safi ya kipuri cha zamani na idadi unayohitaji, nasi tutathibitisha kipuri sahihi kabla hujalipa.",
+    "Closed on major public holidays": "Tumefunga siku kuu kubwa za mapumziko",
+    "We are open Monday to Saturday, 8:00 am to 6:00 pm. We are closed on major public holidays, such as Christmas Day.": "Tuko wazi Jumatatu hadi Jumamosi, saa 2:00 asubuhi hadi saa 12:00 jioni. Tunafunga siku kuu kubwa za mapumziko, kama Sikukuu ya Krismasi.",
+    "We are in Dar es Salaam, Tanzania. We are open Monday to Saturday, 8:00 am to 6:00 pm. We are closed on major public holidays, such as Christmas Day.": "Tuko Dar es Salaam, Tanzania. Tunafungua Jumatatu hadi Jumamosi, saa 2:00 asubuhi hadi saa 12:00 jioni. Tunafunga siku kuu kubwa za mapumziko, kama Sikukuu ya Krismasi."
   },
   "attr": {
     "GWAM | Sewing Supplies, Farm Services, Surveying and Machinery Rentals": "GWAM | Vifaa vya Ushonaji, Huduma za Kilimo, Upimaji Ardhi na Ukodishaji wa Mitambo",
@@ -849,8 +852,8 @@
       "\"GWAM Tailoring iko wapi?\""
     ],
     [
-      "\"We are in Dar es Salaam, Tanzania. We are open Monday to Saturday, 8:00 am to 6:00 pm.\"",
-      "\"Tuko Dar es Salaam, Tanzania. Tunafungua Jumatatu hadi Jumamosi, saa 2:00 asubuhi hadi saa 12:00 jioni.\""
+      "\"We are in Dar es Salaam, Tanzania. We are open Monday to Saturday, 8:00 am to 6:00 pm. We are closed on major public holidays, such as Christmas Day.\"",
+      "\"Tuko Dar es Salaam, Tanzania. Tunafungua Jumatatu hadi Jumamosi, saa 2:00 asubuhi hadi saa 12:00 jioni. Tunafunga siku kuu kubwa za mapumziko, kama Sikukuu ya Krismasi.\""
     ],
     [
       "\"Do your sewing machines have a warranty?\"",
