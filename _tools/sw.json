@@ -193,7 +193,7 @@
     "Do rentals come with an operator?": "Mitambo inakuja na mwendeshaji?",
     "Yes. Every machine is rented with our operator, and the operator's cost is paid by the customer.": "Ndiyo. Kila mtambo unakodishwa pamoja na mwendeshaji wetu, na gharama za mwendeshaji hulipwa na mteja.",
     "See our rentals": "Tazama ukodishaji wetu",
-    "Which sewing machines do you sell?": "Mnauza cherehani gani?",
+    "Which sewing machines do you sell?": "Mnauza cherehani zipi?",
     "We sell industrial and domestic sewing machines from many brands, including JUKE and Kingafire.": "Tunauza cherehani za viwandani na za nyumbani za aina nyingi, zikiwemo JUKE na Kingafire.",
     "We also sell threads, zippers, needles, lace, buttons, interlining and our own GWAM shoulder pads.": "Pia tunauza nyuzi, zipu, sindano, lesi, vifungo, interlining na pedi za mabega za chapa yetu ya GWAM.",
     "See our sewing supplies": "Tazama vifaa vyetu vya ushonaji",
@@ -418,7 +418,6 @@
     "Message the shop on WhatsApp for the fastest reply, or call us.": "Tuandikie dukani kwa WhatsApp upate jibu haraka, au tupigie simu.",
     "GWAM Tailoring is part of GWAM.": "GWAM Tailoring ni sehemu ya GWAM.",
     "Visit GWAM Holdings &rarr;": "Tembelea GWAM Holdings &rarr;",
-    "gwamholdingstz.com": "gwamholdingstz.com",
     "Sewing &amp; Tailoring Supplies &rarr;": "Vifaa vya Ushonaji &rarr;",
     "Beaded flower appliqu&eacute;s": "Mapambo ya maua yenye shanga",
     "Ready-made beaded and rhinestone flower appliqu&eacute;s to sew on dresses, gowns and special-occasion wear, in many colours.": "Mapambo ya maua yaliyotengenezwa tayari, yenye shanga na vito vya kung'aa, ya kushona kwenye magauni na mavazi ya sherehe, kwa rangi nyingi.",
@@ -462,7 +461,21 @@
     "Black and gold buttons": "Vifungo vya nyeusi na dhahabu",
     "Black buttons with gold pattern": "Vifungo vyeusi vyenye nakshi za dhahabu",
     "Black and gold flower buttons": "Vifungo vya maua nyeusi na dhahabu",
-    "Silver swirl buttons": "Vifungo vya fedha vya mzunguko"
+    "Silver swirl buttons": "Vifungo vya fedha vya mzunguko",
+    "We also make dustless chalk for schools. Ask the shop about school orders.": "Pia tunatengeneza chaki zisizo na vumbi kwa shule. Uliza dukani kuhusu oda za shule.",
+    "Questions customers ask": "Maswali ya wateja",
+    "Where is GWAM Tailoring?": "GWAM Tailoring iko wapi?",
+    "We are in Dar es Salaam, Tanzania. We are open Monday to Saturday, 8:00 am to 6:00 pm.": "Tuko Dar es Salaam, Tanzania. Tunafungua Jumatatu hadi Jumamosi, saa 2:00 asubuhi hadi saa 12:00 jioni.",
+    "Do your sewing machines have a warranty?": "Cherehani zenu zina dhamana?",
+    "Yes. New sewing machines come with a 6-month warranty. We sell new machines only.": "Ndiyo. Cherehani mpya zina dhamana ya miezi 6. Tunauza cherehani mpya tu.",
+    "Industrial and domestic machines from many brands, including the JUKE 8700, 8700D, 747 overlock and 20U43 zigzag, the Kingafire 81 overlock and treadle machines.": "Cherehani za viwandani na za nyumbani za chapa nyingi, zikiwemo JUKE 8700, 8700D, 747 overlock na 20U43 zigzag, Kingafire 81 overlock na cherehani za mguu.",
+    "Yes. Tell us your machine model and the part you need.": "Ndiyo. Tuambie aina ya cherehani yako na kipuri unachohitaji.",
+    "Yes. We can set up the machine and train your team, at the customer's cost.": "Ndiyo. Tunaweza kufunga cherehani na kufundisha timu yako, kwa gharama ya mteja.",
+    "Do you sell in bulk or wholesale?": "Mnauza kwa jumla?",
+    "Yes. Bulk and wholesale orders are welcome. Send us the items and quantities on WhatsApp.": "Ndiyo. Oda za jumla zinakaribishwa. Tutumie bidhaa na idadi kwenye WhatsApp.",
+    "Do you deliver outside Dar es Salaam?": "Mnasafirisha nje ya Dar es Salaam?",
+    "We deliver within Dar es Salaam. For customers elsewhere in Tanzania or East Africa, we deliver your order to your transport agent in Dar es Salaam.": "Tunasafirisha ndani ya Dar es Salaam. Kwa wateja wa mikoani au Afrika Mashariki, tunapeleka oda yako kwa wakala wako wa usafirishaji hapa Dar es Salaam.",
+    "M-Pesa, Mixx by Yas, Airtel Money, bank transfer, or bank card on our POS machine at the shop.": "M-Pesa, Mixx by Yas, Airtel Money, uhamisho wa benki, au kadi ya benki kwenye mashine yetu ya POS dukani."
   },
   "attr": {
     "GWAM | Sewing Supplies, Farm Services, Surveying and Machinery Rentals": "GWAM | Vifaa vya Ushonaji, Huduma za Kilimo, Upimaji Ardhi na Ukodishaji wa Mitambo",
@@ -598,7 +611,8 @@
     "Bag of black and gold buttons with a cut-out flower": "Mfuko wa vifungo vya nyeusi na dhahabu vyenye ua lililochongwa",
     "Bag of silver swirl buttons": "Mfuko wa vifungo vya fedha vya mzunguko",
     "Hello GWAM Tailoring, I'd like a price for zippers and zipper sliders.": "Habari GWAM Tailoring, naomba bei ya zipu na vichwa vya zipu.",
-    "Hello GWAM Tailoring, I'd like a price for buttons.": "Habari GWAM Tailoring, naomba bei ya vifungo."
+    "Hello GWAM Tailoring, I'd like a price for buttons.": "Habari GWAM Tailoring, naomba bei ya vifungo.",
+    "Sewing machines and tailoring accessories in Dar es Salaam: new machines with a 6-month warranty, lace, rhinestone appliqués, buttons, zippers, shoulder pads, threads and spare parts. Wholesale welcome.": "Cherehani na vifaa vya ushonaji Dar es Salaam: cherehani mpya zenye dhamana ya miezi 6, lesi, mapambo ya vito, vifungo, zipu, pedi za mabega, nyuzi na vipuri. Jumla inakaribishwa."
   },
   "raw": [
     [
@@ -618,20 +632,72 @@
       "<a class=\"lang-switch\" data-lang-switch href=\"./\" hreflang=\"en\" lang=\"en\"><span class=\"lang-long\">English</span><span class=\"lang-short\">EN</span></a>"
     ],
     [
-      "href=\"https://gwamholdingstz.com/#chalk\"",
-      "href=\"https://gwamholdingstz.com/sw.html#chalk\""
-    ],
-    [
-      "href=\"https://gwamholdingstz.com/sewing-machines-dar-es-salaam.html\"",
-      "href=\"https://gwamholdingstz.com/cherehani-dar-es-salaam.html\""
-    ],
-    [
-      "href=\"https://gwamholdingstz.com/\"",
-      "href=\"https://gwamholdingstz.com/sw.html\""
-    ],
-    [
       "\"Hello GWAM Tailoring, I'd like to ask about your products.\"",
       "\"Habari GWAM Tailoring, naomba kuuliza kuhusu bidhaa zenu.\""
+    ],
+    [
+      "\"Where is GWAM Tailoring?\"",
+      "\"GWAM Tailoring iko wapi?\""
+    ],
+    [
+      "\"We are in Dar es Salaam, Tanzania. We are open Monday to Saturday, 8:00 am to 6:00 pm.\"",
+      "\"Tuko Dar es Salaam, Tanzania. Tunafungua Jumatatu hadi Jumamosi, saa 2:00 asubuhi hadi saa 12:00 jioni.\""
+    ],
+    [
+      "\"Do your sewing machines have a warranty?\"",
+      "\"Cherehani zenu zina dhamana?\""
+    ],
+    [
+      "\"Yes. New sewing machines come with a 6-month warranty. We sell new machines only.\"",
+      "\"Ndiyo. Cherehani mpya zina dhamana ya miezi 6. Tunauza cherehani mpya tu.\""
+    ],
+    [
+      "\"Which sewing machines do you sell?\"",
+      "\"Mnauza cherehani zipi?\""
+    ],
+    [
+      "\"Industrial and domestic machines from many brands, including the JUKE 8700, 8700D, 747 overlock and 20U43 zigzag, the Kingafire 81 overlock and treadle machines.\"",
+      "\"Cherehani za viwandani na za nyumbani za chapa nyingi, zikiwemo JUKE 8700, 8700D, 747 overlock na 20U43 zigzag, Kingafire 81 overlock na cherehani za mguu.\""
+    ],
+    [
+      "\"Do you sell spare parts?\"",
+      "\"Mnauza vipuri?\""
+    ],
+    [
+      "\"Yes. Tell us your machine model and the part you need.\"",
+      "\"Ndiyo. Tuambie aina ya cherehani yako na kipuri unachohitaji.\""
+    ],
+    [
+      "\"Can you set up the machine and train us?\"",
+      "\"Mnaweza kufunga cherehani na kutufundisha?\""
+    ],
+    [
+      "\"Yes. We can set up the machine and train your team, at the customer's cost.\"",
+      "\"Ndiyo. Tunaweza kufunga cherehani na kufundisha timu yako, kwa gharama ya mteja.\""
+    ],
+    [
+      "\"Do you sell in bulk or wholesale?\"",
+      "\"Mnauza kwa jumla?\""
+    ],
+    [
+      "\"Yes. Bulk and wholesale orders are welcome. Send us the items and quantities on WhatsApp.\"",
+      "\"Ndiyo. Oda za jumla zinakaribishwa. Tutumie bidhaa na idadi kwenye WhatsApp.\""
+    ],
+    [
+      "\"Do you deliver outside Dar es Salaam?\"",
+      "\"Mnasafirisha nje ya Dar es Salaam?\""
+    ],
+    [
+      "\"We deliver within Dar es Salaam. For customers elsewhere in Tanzania or East Africa, we deliver your order to your transport agent in Dar es Salaam.\"",
+      "\"Tunasafirisha ndani ya Dar es Salaam. Kwa wateja wa mikoani au Afrika Mashariki, tunapeleka oda yako kwa wakala wako wa usafirishaji hapa Dar es Salaam.\""
+    ],
+    [
+      "\"How can I pay?\"",
+      "\"Nitalipaje?\""
+    ],
+    [
+      "\"M-Pesa, Mixx by Yas, Airtel Money, bank transfer, or bank card on our POS machine at the shop.\"",
+      "\"M-Pesa, Mixx by Yas, Airtel Money, uhamisho wa benki, au kadi ya benki kwenye mashine yetu ya POS dukani.\""
     ]
   ]
 }
