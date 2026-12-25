@@ -105,7 +105,7 @@
    "name": "Mnauza vipuri?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Ndiyo. Tuambie aina ya cherehani yako na kipuri unachohitaji."
+    "text": "Ndiyo. Tutumie chapa na aina ya cherehani yako, picha safi ya kipuri cha zamani na idadi unayohitaji, nasi tutathibitisha kipuri sahihi kabla hujalipa."
    }
   },
   {
@@ -625,6 +625,14 @@
   .t-logo img { width: 40px; height: 40px; object-fit: contain; background: #fbf6ec; border-radius: 50%; padding: 3px; }
   .t-logo b { display: block; font-size: 1.15rem; letter-spacing: .03em; line-height: 1.1; }
   .t-logo small { display: block; font-size: .62rem; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
+  .uses { margin-top: 18px; border-top: 1px solid rgba(46,26,14,.12); padding-top: 14px; }
+  .uses h4, .spare-tip h4 { margin: 0 0 10px; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); }
+  .uses dl { margin: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px 28px; }
+  .uses dt { font-weight: 700; }
+  .uses dd { margin: 2px 0 0; color: #5a4a3e; font-size: .94rem; line-height: 1.5; }
+  .spare-tip { margin-top: 16px; background: #faf5ea; border-left: 4px solid var(--gold); border-radius: var(--radius); padding: 14px 16px; }
+  .spare-tip p { margin: 0 0 6px; }
+  @media (max-width: 720px) { .uses dl { grid-template-columns: 1fr; } }
   .faq { margin-top: 28px; }
   .faq h3 { margin: 0 0 10px; }
   .faq-item { background: #fff; border: 1px solid rgba(46,26,14,.12); border-radius: var(--radius); padding: 12px 16px; margin-bottom: 8px; }
@@ -719,6 +727,16 @@
             <figure><img src="images/sewing/kingafire-81-overlock.jpg" alt="Mashine ya overlock Kingafire 81 dukani GWAM Tailoring" loading="lazy" style="object-position: center 70%"><figcaption>Kingafire 81 overlock</figcaption></figure>
             <figure><img src="images/sewing/treadle-machine.jpg" alt="Cherehani ya kukanyaga na meza yake dukani GWAM Tailoring, na rafu za vifungo nyuma" loading="lazy" style="object-position: center 30%"><figcaption>Cherehani ya kukanyaga na meza yake</figcaption></figure>
           </div>
+          <div class="uses">
+          <h4>Kila bidhaa ni ya nini</h4>
+          <dl>
+            <div><dt>JUKE 8700D</dt><dd>Cherehani ya viwandani ya sindano moja yenye mota ndani na paneli ya kidijitali. Kwa mshono ulionyooka, wa haraka na nadhifu kwenye mashati, suruali, magauni na sare.</dd></div>
+            <div><dt>JUKE 8700</dt><dd>Cherehani ya viwandani ya sindano moja kwa mshono ulionyooka wa kila siku kwenye karakana na uzalishaji wa nguo.</dd></div>
+            <div><dt>Cherehani za overlock (JUKE 747, Kingafire 81)</dt><dd>Hukata, hushona na kumalizia ukingo wa kitambaa kwa hatua moja ili mshono uwe safi na usifumuke. Hutumika karibu kwenye kila nguo, na kwenye fulana na vitambaa vinavyovutika.</dd></div>
+            <div><dt>JUKE 20U43 zigzag</dt><dd>Hushona mshono wa zigzag kwa urembo wa kingo, kushonea lesi na mapambo, kushona mpira (elastic) na kumalizia kingo.</dd></div>
+            <div><dt>Cherehani ya mguu</dt><dd>Cherehani ya nyumbani inayoendeshwa kwa mguu, hivyo inafanya kazi bila umeme. Inafaa mafundi wa nyumbani na maeneo yenye umeme usio wa uhakika.</dd></div>
+          </dl>
+          </div>
           </div>
         </details>
         <details class="acc" id="t-lace">
@@ -745,10 +763,18 @@
             <figure><img src="images/sewing/lace-trim.jpg" alt="Lesi za maua zenye shanga za dhahabu, rangi nyeupe, dhahabu, nyeusi na beji" loading="lazy"><figcaption>Lesi yenye shanga</figcaption></figure>
             <figure><img src="images/sewing/flower-lace-trim.jpg" alt="Lesi za maua ya 3D, rangi nyeusi, dhahabu, beji na nyeupe" loading="lazy"><figcaption>Lesi ya maua ya 3D</figcaption></figure>
             <figure><img src="images/sewing/rose-lace-trim.jpg" alt="Lesi za waridi, rangi ya beji, nyeusi, dhahabu na nyeupe" loading="lazy"><figcaption>Lesi ya waridi</figcaption></figure>
-            <figure><img src="images/sewing/lace-appliques.jpg" alt="Mapambo ya lesi yenye vimeta, rangi ya dhahabu, nyeupe, nyeusi na fedha" loading="lazy"><figcaption>Mapambo ya lesi ya kubandika</figcaption></figure>
+            <figure><img src="images/sewing/lace-appliques.jpg" alt="Mapambo ya lesi yenye vimeta, rangi ya dhahabu, nyeupe, nyeusi na fedha" loading="lazy"><figcaption>Mapambo ya lesi</figcaption></figure>
             <figure><img src="images/sewing/rhinestone-trim-sunflower.jpg" alt="Mapambo ya alizeti yenye vito: krimu, nyeupe, kijani, zambarau na waridi" loading="lazy"><figcaption>Pambo la alizeti lenye vito</figcaption></figure>
             <figure><img src="images/sewing/rhinestone-trim-leaf.jpg" alt="Mapambo ya majani yenye vito: chungwa, nyeusi, waridi, nyekundu na bluu" loading="lazy"><figcaption>Pambo la majani lenye vito</figcaption></figure>
             <figure class="wide"><img src="images/sewing/rhinestone-trim-flower.jpg" alt="Mapambo ya maua yenye vito: njano, bluu na dhahabu" loading="lazy"><figcaption>Pambo la maua lenye vito</figcaption></figure>
+          </div>
+          <div class="uses">
+          <h4>Kila bidhaa ni ya nini</h4>
+          <dl>
+            <div><dt>Lesi za shanga, maua ya 3D na waridi</dt><dd>Huuzwa kwa urefu ili kupamba pindo, shingo, mikono na kiuno cha magauni, gauni za sherehe, kanzu na nguo za harusi.</dd></div>
+            <div><dt>Mapambo ya lesi</dt><dd>Vipande vya lesi vya kushona kifuani, mgongoni, mikononi au kwenye shela kwa mwonekano wa kifahari.</dd></div>
+            <div><dt>Mapambo ya vito (alizeti, majani, maua)</dt><dd>Mapambo yanayong'aa kwa shingo, mikono, mikanda na mbele ya magauni na kanzu. Shona, au bandika kwa bunduki ya gundi.</dd></div>
+          </dl>
           </div>
           </div>
         </details>
@@ -786,6 +812,16 @@
             <figure><img src="images/sewing/rhinestone-appliques-2.jpg" alt="Mapambo ya maua ya 3D yenye vito: bluu hafifu, nyekundu, waridi, kijani hafifu na kijani" loading="lazy"><figcaption>Mapambo ya vito vya kung'aa, rangi zaidi</figcaption></figure>
             <figure><img src="images/sewing/pearl-crystal-trims.jpg" alt="Mapambo ya lulu na vito yenye vishada: nyeusi, dhahabu na fedha" loading="lazy"><figcaption>Mapambo ya lulu na vito</figcaption></figure>
           </div>
+          <div class="uses">
+          <h4>Kila bidhaa ni ya nini</h4>
+          <dl>
+            <div><dt>Maua makubwa ya 3D yenye vito</dt><dd>Maua makubwa yanayong'aa kwa kuvutia macho kwenye gauni, magauni, kanzu, mikoba na viatu. Shona, au bandika kwa bunduki ya gundi.</dd></div>
+            <div><dt>Maua ya satini</dt><dd>Maua ya satini yenye shanga na vito kwa kiuno, shingo au bega la nguo za sherehe na harusi.</dd></div>
+            <div><dt>Mapambo ya waridi ya 3D yenye lulu</dt><dd>Mapambo ya waridi yaliyoinuka yenye lulu kwa kupamba kifua, mikanda, mapambo ya kichwa na magauni ya sherehe ya watoto.</dd></div>
+            <div><dt>Mapambo na viraka vya maua vyenye vito</dt><dd>Mapambo bapa yenye vito kwa mbele au nyuma ya magauni, kanzu na abaya, na kwa mikoba.</dd></div>
+            <div><dt>Mapambo ya lulu na vito</dt><dd>Vipande vya shanga vyenye vishada kwa shingo, mikono na mikanda ya nguo za sherehe.</dd></div>
+          </dl>
+          </div>
           </div>
         </details>
         <details class="acc" id="t-zippers">
@@ -811,6 +847,14 @@
             <figure><img src="images/sewing/zipper-sliders.jpg" alt="Mifuko ya vichwa vya zipu: dhahabu, dhahabu ya waridi, fedha na kijivu cha chuma" loading="lazy"><figcaption>Vichwa vya zipu</figcaption></figure>
             <figure class="m-wide"><img src="images/sewing/hook-loop-tape.jpg" alt="Roli ya utepe mweusi wa kunata" loading="lazy"><figcaption>Utepe wa kunata</figcaption></figure>
           </div>
+          <div class="uses">
+          <h4>Kila bidhaa ni ya nini</h4>
+          <dl>
+            <div><dt>Zipu</dt><dd>Vifungio vya magauni, sketi, suruali, jaketi na mikoba. Tuambie urefu, rangi na aina unayohitaji.</dd></div>
+            <div><dt>Vichwa vya zipu</dt><dd>Sehemu inayofungua na kufunga zipu. Tumia kubadilisha kichwa kilichovunjika au kupotea badala ya kubadilisha zipu nzima.</dd></div>
+            <div><dt>Utepe wa kunata</dt><dd>Vipande viwili vinavyonata vikibanwa. Kwa kufunga haraka kwenye mikoba, sare, viatu, vifuniko na nguo za watoto.</dd></div>
+          </dl>
+          </div>
           </div>
         </details>
         <details class="acc" id="t-buttons">
@@ -824,9 +868,9 @@
               <h4>Tunauza</h4>
               <ul>
               <li>Vifungo vya chapa ya GWAM</li>
-              <li>Vifungo vyenye vito vya kung'aa</li>
-              <li>Vifungo vya lulu na vyenye kito katikati</li>
-              <li>Vifungo vya nyeusi na dhahabu, fedha na rangi ya enameli</li>
+              <li>Vifungo vyenye vito</li>
+              <li>Vifungo vya lulu na vyenye kito</li>
+              <li>Vifungo vya nyeusi na dhahabu, fedha na enameli</li>
               <li>Kiasi cha jumla na kwa wingi</li>
               </ul>
               <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Habari GWAM Tailoring, naomba bei ya vifungo." href="#contact">Uliza bei</a>
@@ -844,6 +888,15 @@
             <figure><img src="images/sewing/buttons-black-gold-3.jpg" alt="Mfuko wa vifungo vya nyeusi na dhahabu vyenye ua lililochongwa" loading="lazy"><figcaption>Vifungo vya maua nyeusi na dhahabu</figcaption></figure>
             <figure class="m-wide"><img src="images/sewing/buttons-silver-swirl.jpg" alt="Mfuko wa vifungo vya fedha vya mzunguko" loading="lazy"><figcaption>Vifungo vya fedha vya mzunguko</figcaption></figure>
             <figure class="wide"><img src="images/sewing/buttons-rhinestone-3.jpg" alt="Mifuko ya vifungo vyenye vito: fedha, dhahabu, nyeusi, kijivu, bluu na kijani" loading="lazy"><figcaption>Vifungo vyenye vito, mitindo zaidi</figcaption></figure>
+          </div>
+          <div class="uses">
+          <h4>Kila bidhaa ni ya nini</h4>
+          <dl>
+            <div><dt>Vifungo vyenye vito</dt><dd>Vifungo vinavyong'aa kwa nguo za sherehe, kanzu, abaya na suti za wanawake.</dd></div>
+            <div><dt>Vifungo vya lulu na vyenye kito</dt><dd>Vifungo maridadi kwa blauzi, magauni na jaketi.</dd></div>
+            <div><dt>Vifungo vya nyeusi na dhahabu, fedha na enameli</dt><dd>Vifungo vya kawaida kwa suti, blazer, makoti na sare.</dd></div>
+            <div><dt>Vifungo vya chapa ya GWAM</dt><dd>Vifungo vyetu wenyewe vya mitindo mingi, vimefungwa kwenye mifuko kwa mafundi na maduka.</dd></div>
+          </dl>
           </div>
           </div>
         </details>
@@ -866,7 +919,14 @@
             </div>
             <div class="gallery two">
             <figure><img src="images/sewing/gwam-shoulder-pads.jpg" alt="Mifuko ya pedi za mabega za GWAM, jozi 50 kila mmoja, rangi nyeupe, kijivu na nyeusi" loading="lazy"><figcaption>Pedi za mabega za GWAM</figcaption></figure>
-            <figure><img src="images/sewing/woven-interlining.jpg" alt="Jora nyeupe na nyeusi za interlining ya kufuma" loading="lazy"><figcaption>Interlining ya kufuma</figcaption></figure>
+            <figure><img src="images/sewing/woven-interlining.jpg" alt="Jora nyeupe na nyeusi za interlining ya kufuma" loading="lazy"><figcaption>Interlining iliyofumwa</figcaption></figure>
+          </div>
+          <div class="uses">
+          <h4>Kila bidhaa ni ya nini</h4>
+          <dl>
+            <div><dt>Pedi za mabega</dt><dd>Hushonwa ndani ya bega ili suti, blazer, jaketi na baadhi ya magauni yawe na bega nadhifu na imara.</dd></div>
+            <div><dt>Interlining iliyofumwa</dt><dd>Huwekwa ndani ya kola, mikono, mikanda ya kiuno, sehemu za vifungo na mbele ya jaketi ili ziwe imara na zishike umbo.</dd></div>
+          </dl>
           </div>
           </div>
         </details>
@@ -917,6 +977,14 @@
             <figure><img src="images/sewing/flying-tiger-needles.jpg" alt="Sindano za cherehani za Flying Tiger HAx1 15x1 saizi 90/14, boksi na pakiti" loading="lazy"><figcaption>Sindano za cherehani za Flying Tiger</figcaption></figure>
             <figure><img src="images/sewing/balance-hand-needles.jpg" alt="Sindano za mkono za chuma za chapa ya Balance Na. 5/0" loading="lazy"><figcaption>Sindano za mkono za Balance</figcaption></figure>
           </div>
+          <div class="uses">
+          <h4>Kila bidhaa ni ya nini</h4>
+          <dl>
+            <div><dt>Koni za nyuzi</dt><dd>Koni kubwa zinazokaa kwenye stendi ya nyuzi ya cherehani za viwandani na overlock. Nyeupe na nyeusi ndizo zinazotumika zaidi.</dd></div>
+            <div><dt>Sindano za cherehani za Flying Tiger (HA&times;1 / 15&times;1)</dt><dd>Kwa cherehani za nyumbani na za mguu. Saizi 90/14 inafaa vitambaa vya kati kama pamba, poplin na TC. Cherehani za viwandani hutumia aina nyingine ya sindano, kwa hiyo tuambie aina ya cherehani yako.</dd></div>
+            <div><dt>Sindano za mkono za Balance</dt><dd>Sindano imara za chuma kwa kushona kwa mkono, kudarizi na kumalizia. Na. 5/0 ni saizi kubwa kwa vitambaa vizito.</dd></div>
+          </dl>
+          </div>
           </div>
         </details>
         <details class="acc" id="t-tools">
@@ -941,12 +1009,23 @@
             </div>
             </div>
             <div class="gallery">
-            <figure><img src="images/sewing/pattern-rulers.jpg" alt="Seti ya rula za mitindo za fundi" loading="lazy"><figcaption>Rula za mitindo</figcaption></figure>
-            <figure><img src="images/sewing/snap-button-press.jpg" alt="Mashine ya kijani ya kubandika vifungo pamoja na vipande vyake, dukani GWAM Tailoring" loading="lazy" style="object-position: center 60%"><figcaption>Mashine ya kubandika vifungo</figcaption></figure>
-            <figure><img src="images/sewing/gwam-chalk-box.jpg" alt="Boksi la chaki za chapa ya GWAM lenye nembo ya GWAM" loading="lazy" style="object-position: center 60%"><figcaption>Chaki za GWAM</figcaption></figure>
+            <figure><img src="images/sewing/pattern-rulers.jpg" alt="Seti ya rula za mitindo za fundi" loading="lazy"><figcaption>Rula za pateni</figcaption></figure>
+            <figure><img src="images/sewing/snap-button-press.jpg" alt="Mashine ya kijani ya kubandika vifungo pamoja na vipande vyake, dukani GWAM Tailoring" loading="lazy" style="object-position: center 60%"><figcaption>Mashine ya kubana vifungo</figcaption></figure>
+            <figure><img src="images/sewing/gwam-chalk-box.jpg" alt="Boksi la chaki za chapa ya GWAM lenye nembo ya GWAM" loading="lazy" style="object-position: center 60%"><figcaption>Chaki ya GWAM</figcaption></figure>
             <figure><img src="images/sewing/hot-glue-gun.jpg" alt="Bunduki ya bluu ya gundi moto ya 60 W" loading="lazy"><figcaption>Bunduki ya gundi moto (60 W)</figcaption></figure>
             <figure><img src="images/sewing/tape-measures.jpg" alt="Tepu za kupimia za ushonaji za Two Birds kwenye boksi, rangi kadhaa" loading="lazy"><figcaption>Tepu za kupimia za Two Birds</figcaption></figure>
             <figure><img src="images/sewing/awls-tweezers.jpg" alt="Vitobolea na koleo ndogo za ushonaji" loading="lazy"><figcaption>Vitobolea na koleo ndogo</figcaption></figure>
+          </div>
+          <div class="uses">
+          <h4>Kila bidhaa ni ya nini</h4>
+          <dl>
+            <div><dt>Rula za pateni</dt><dd>Rula zilizopinda za kuchora shingo, mikono, nyonga na umbo la suruali kwa usahihi kwenye karatasi au kitambaa.</dd></div>
+            <div><dt>Mashine ya kubana vifungo</dt><dd>Mashine ya mkono yenye dai za kubana vifungo vya kubonyeza kwa uimara kwenye nguo, mikoba na sare.</dd></div>
+            <div><dt>Chaki ya GWAM</dt><dd>Kwa kuweka alama za kukata na kushona kwenye kitambaa. Hufutika baada ya kushona.</dd></div>
+            <div><dt>Bunduki ya gundi moto (60 W)</dt><dd>Huyeyusha vijiti vya gundi kubandika vito, mapambo, maua na urembo kwa haraka.</dd></div>
+            <div><dt>Tepu za kupimia za Two Birds</dt><dd>Tepu laini za kupima vipimo vya mwili na kupima kitambaa.</dd></div>
+            <div><dt>Vitobolea na koleo ndogo</dt><dd>Kitobolea huweka alama za mifuko na dati na kutoboa matundu madogo. Koleo ndogo husaidia kupitisha uzi kwenye overlock na kuondoa nyuzi zilizolegea.</dd></div>
+          </dl>
           </div>
           </div>
         </details>
@@ -979,7 +1058,7 @@
             <figure><img src="images/sewing/parts/needle-plates.jpg" alt="Kipuri cha cherehani: Bamba za sindano" loading="lazy"><figcaption>Bamba za sindano</figcaption></figure>
             <figure><img src="images/sewing/parts/presser-feet.jpg" alt="Kipuri cha cherehani: Miguu ya kukandamiza" loading="lazy"><figcaption>Miguu ya kukandamiza</figcaption></figure>
             <figure><img src="images/sewing/parts/shuttle-races.jpg" alt="Kipuri cha cherehani: Njia za shuttle" loading="lazy"><figcaption>Njia za shuttle</figcaption></figure>
-            <figure><img src="images/sewing/parts/face-plate.jpg" alt="Kipuri cha cherehani: Bamba la mbele lenye tensheni ya uzi" loading="lazy"><figcaption>Bamba la mbele lenye tensheni ya uzi</figcaption></figure>
+            <figure><img src="images/sewing/parts/face-plate.jpg" alt="Kipuri cha cherehani: Bamba la mbele lenye tensheni ya uzi" loading="lazy"><figcaption>Bamba la mbele lenye tensheni</figcaption></figure>
             <figure><img src="images/sewing/parts/take-up-lever.jpg" alt="Kipuri cha cherehani: Lever ya kuvuta uzi" loading="lazy"><figcaption>Lever ya kuvuta uzi</figcaption></figure>
             <figure><img src="images/sewing/parts/presser-bar-lifter.jpg" alt="Kipuri cha cherehani: Kiinua cha presser bar" loading="lazy"><figcaption>Kiinua cha presser bar</figcaption></figure>
             <figure><img src="images/sewing/parts/presser-bar.jpg" alt="Kipuri cha cherehani: Presser bar" loading="lazy"><figcaption>Presser bar</figcaption></figure>
@@ -1016,6 +1095,40 @@
             <figure><img src="images/sewing/parts/sharpening-belts.jpg" alt="Kipuri cha cherehani: Mikanda ya kunoa kwa mashine za kukata" loading="lazy"><figcaption>Mikanda ya kunoa kwa mashine za kukata</figcaption></figure>
             <figure><img src="images/sewing/overlock-knives.jpg" alt="Visu vya overlock vya Golden Eagle KR23 na KR35 pamoja na maboksi yake" loading="lazy" style="object-position: left center"><figcaption>Visu vya overlock vya Golden Eagle</figcaption></figure>
           </div>
+          <div class="uses">
+          <h4>Kila bidhaa ni ya nini</h4>
+          <dl>
+            <div><dt>Ndoano za mzunguko (viwandani)</dt><dd>Hushika uzi wa sindano kutengeneza kila mshono kwenye cherehani za viwandani. Badilisha mishono ikiruka au uzi ukikatika mara kwa mara.</dd></div>
+            <div><dt>Ndoano za shuttle na njia za shuttle (nyumbani)</dt><dd>Hutengeneza mshono kwenye cherehani za nyumbani na za mguu. Njia ya shuttle hushikilia ndoano mahali pake.</dd></div>
+            <div><dt>Vikasha vya bobini</dt><dd>Hushikilia bobini na kuweka tensheni ya uzi wa chini. Badilisha kikipasuka au tensheni isiporekebishika.</dd></div>
+            <div><dt>Kizungushio cha bobini</dt><dd>Huzungushia uzi kwenye bobini tupu wakati cherehani inafanya kazi.</dd></div>
+            <div><dt>Bamba za sindano</dt><dd>Bamba lililo chini ya sindano. Badilisha likikwaruzika, kwa sababu bamba lenye mikwaruzo hukata uzi.</dd></div>
+            <div><dt>Meno ya feed</dt><dd>Sehemu yenye meno chini ya bamba la sindano inayosogeza kitambaa mbele. Badilisha meno yakichakaa na kitambaa kisiposogea vizuri.</dd></div>
+            <div><dt>Miguu ya kukandamiza na skrubu ya kidole</dt><dd>Hushikilia kitambaa kikiwa bapa wakati wa kushona. Tumia mguu wa kawaida kwa mshono ulionyooka na mguu wa zipu kwa zipu. Skrubu ya kidole hufunga mguu kwa mkono.</dd></div>
+            <div><dt>Presser bar na kiinua chake</dt><dd>Presser bar hushikilia mguu wa kukandamiza juu ya kitambaa. Kiinua huinua na kushusha mguu.</dd></div>
+            <div><dt>Vibano vya sindano</dt><dd>Hushikilia sindano imara kwenye needle bar. Badilisha sindano ikiendelea kuteleza.</dd></div>
+            <div><dt>Lever ya kuvuta uzi</dt><dd>Huvuta uzi wa juu baada ya kila mshono ili kuukaza.</dd></div>
+            <div><dt>Bamba la mbele lenye tensheni</dt><dd>Kifuniko cha upande wa kushoto wa cherehani chenye tensheni ya uzi wa juu.</dd></div>
+            <div><dt>Lever ya urefu wa mshono</dt><dd>Huweka urefu wa kila mshono.</dd></div>
+            <div><dt>Shafti (ya juu na ya chini)</dt><dd>Shafti kuu zinazozunguka. Ya juu huendesha sindano, ya chini huendesha ndoano au shuttle na feed.</dd></div>
+            <div><dt>Kranki, fimbo za kuunganisha na viungo</dt><dd>Hupeleka mzunguko kutoka kwenye shafti kwenda kwenye needle bar, lever ya uzi, shuttle na feed. Badilisha vikichakaa, vikipinda au vikitoa kelele.</dd></div>
+            <div><dt>Shafti za feed, uma, kranki na kemu ya feed</dt><dd>Husogeza meno ya feed juu, chini, mbele na nyuma ili kitambaa kisogee sawasawa.</dd></div>
+            <div><dt>Kiendesha shuttle</dt><dd>Husogeza ndoano ya shuttle kwenye cherehani za nyumbani na za mguu.</dd></div>
+            <div><dt>Kola na bushi za shafti</dt><dd>Kola hushikilia shafti mahali pake. Bushi ni mikono ambamo shafti huzunguka. Badilisha bushi shafti ikilegea au ikitoa kelele.</dd></div>
+            <div><dt>Washa ya kusimamisha mzunguko</dt><dd>Hukuwezesha kulegeza gurudumu la mkono ili kuzungusha bobini bila sindano kusogea (cherehani za nyumbani na za mguu).</dd></div>
+            <div><dt>Bamba la duara, skrubu na nati</dt><dd>Vipuri vidogo vya kufunga na kufunika, kubadilisha vilivyopotea au kuharibika.</dd></div>
+            <div><dt>Mkono wa kuzungusha</dt><dd>Hukuwezesha kuzungusha cherehani ya nyumbani kwa mkono pasipo mguu au mota.</dd></div>
+            <div><dt>Mikanda ya mota yenye meno</dt><dd>Huunganisha mota ndogo na cherehani. Badilisha ukipasuka au ukiteleza.</dd></div>
+            <div><dt>Bisibisi ya cherehani</dt><dd>Bisibisi ndogo ya kubadilisha sindano, bamba za sindano na miguu ya kukandamiza.</dd></div>
+            <div><dt>Mikanda ya kunoa</dt><dd>Mikanda ya kubadilisha ya kunolea kisu cha mashine za kukata vitambaa.</dd></div>
+            <div><dt>Visu vya overlock vya Golden Eagle</dt><dd>Hukata ukingo wa kitambaa kabla overlock haijashona. Badilisha ukingo ukionekana mbaya au kitambaa kikitafunwa. Tuambie aina ya kisu, kwa mfano KR23 au KR35.</dd></div>
+          </dl>
+          </div>
+          <div class="spare-tip">
+            <h4>Kuagiza kipuri sahihi</h4>
+            <p>Tutumie chapa na aina ya cherehani yako (iko kwenye lebo yake), picha safi ya kipuri cha zamani, na idadi unayohitaji. Tutathibitisha kipuri sahihi kabla hujalipa.</p>
+            <p>Weka vipuri hivi karakana kwako ili kazi isisimame: sindano, bobini, kikasha cha bobini, mguu wa kukandamiza, mkanda wa mota na visu vya overlock.</p>
+          </div>
           </div>
         </details>
       </div>
@@ -1035,7 +1148,7 @@
         <details class="faq-item"><summary>GWAM Tailoring iko wapi?</summary><p>Tuko Dar es Salaam, Tanzania. Tunafungua Jumatatu hadi Jumamosi, saa 2:00 asubuhi hadi saa 12:00 jioni.</p></details>
         <details class="faq-item"><summary>Cherehani zenu zina dhamana?</summary><p>Ndiyo. Cherehani mpya zina dhamana ya miezi 6. Tunauza cherehani mpya tu.</p></details>
         <details class="faq-item"><summary>Mnauza cherehani zipi?</summary><p>Cherehani za viwandani na za nyumbani za chapa nyingi, zikiwemo JUKE 8700, 8700D, 747 overlock na 20U43 zigzag, Kingafire 81 overlock na cherehani za mguu.</p></details>
-        <details class="faq-item"><summary>Mnauza vipuri?</summary><p>Ndiyo. Tuambie aina ya cherehani yako na kipuri unachohitaji.</p></details>
+        <details class="faq-item"><summary>Mnauza vipuri?</summary><p>Ndiyo. Tutumie chapa na aina ya cherehani yako, picha safi ya kipuri cha zamani na idadi unayohitaji, nasi tutathibitisha kipuri sahihi kabla hujalipa.</p></details>
         <details class="faq-item"><summary>Mnaweza kufunga cherehani na kutufundisha?</summary><p>Ndiyo. Tunaweza kufunga cherehani na kufundisha timu yako, kwa gharama ya mteja.</p></details>
         <details class="faq-item"><summary>Mnauza kwa jumla?</summary><p>Ndiyo. Oda za jumla zinakaribishwa. Tutumie bidhaa na idadi kwenye WhatsApp.</p></details>
         <details class="faq-item"><summary>Mnasafirisha nje ya Dar es Salaam?</summary><p>Tunasafirisha ndani ya Dar es Salaam. Kwa wateja wa mikoani au Afrika Mashariki, tunapeleka oda yako kwa wakala wako wa usafirishaji hapa Dar es Salaam.</p></details>
